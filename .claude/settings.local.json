@@ -1,7 +1,15 @@
 {
   "permissions": {
     "allow": [
-      "Bash(python -)"
+      "Bash(python -)",
+      "mcp__mssql-olap__read_data",
+      "mcp__mssql-olap__search_schema",
+      "Read(//c/Users/m.penkin/.claude/skills/**)",
+      "Bash(where wkhtmltopdf *)",
+      "Bash(where pandoc *)",
+      "mcp__mssql-olap__list_databases",
+      "Bash(bash \"C:/Users/M09B0~1.PEN/AppData/Local/Temp/claude/c--Users-m-penkin--claude-projects-dwh/1b9b2512-de29-4fc0-95a0-18ba8ce96d0a/scratchpad/push_to_dwh.sh\")",
+      "Bash(mkdir -p \"C:/Users/M09B0~1.PEN/AppData/Local/Temp/claude/c--Users-m-penkin--claude-projects-dwh/1b9b2512-de29-4fc0-95a0-18ba8ce96d0a/scratchpad/impl\")"
     ]
   }
 }
